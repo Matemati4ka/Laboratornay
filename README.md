@@ -157,4 +157,4 @@
 
 * **Студент:** Васильев Илья Валентинович
 * **Email:** vasilev1@phystech.pro
-* **GitHub:** https://github.com/IliaVasilevUBST2301
+* **GitHub:** https://github.com/Matemati4ka
