@@ -1,0 +1,44 @@
+body {
+    background: #1abc9c;
+    font-family: Tahoma, Arial, sans-serif;
+    color: #333333; /* Исправлена опечатка из методички */
+}
+
+/* Задание: Установите для заголовка первого уровня шрифт с засечками */
+h1 {
+    font-family: "Times New Roman", Times, serif;
+}
+
+/* Задание: Добавьте границы для таблицы */
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
+p, h4 {
+    margin-bottom: 0;
+}
+
+/* Задание: Измените размер шрифта для подзаголовков четвертого уровня */
+h4 {
+    font-size: 18px; /* Заменили 14px на 18px */
+}
+
+ul, ol {
+    margin: 0;
+}
+
+table tr td, table tr th {
+    padding: 5px;
+}
+
+/* Задание: Сделайте ширину таблицы на 100% экрана */
+table {
+    width: 100%;
+}
+
+/* Задание: Сделайте картинку высотой 30px */
+img {
+    height: 30px;
+    width: auto;
+}
